@@ -76,22 +76,114 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   head: () => ({
     meta: [
       { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      {
+        name: "viewport",
+        content: "width=device-width, initial-scale=1, viewport-fit=cover",
+      },
+      {
+        title:
+          "Kavya Dresses | Ladies Tailor & Designer Blouse Stitching in Bengaluru",
+      },
+      {
+        name: "description",
+        content:
+          "Kavya Dresses is a premium ladies tailoring boutique in Chandra Layout, Canara Bank Colony, Bengaluru. Designer blouse stitching, bridal blouse, lehenga, long frock, kurti stitching, aari & maggam work, alterations and custom stitching.",
+      },
+      {
+        name: "keywords",
+        content:
+          "ladies tailor in Bengaluru, ladies tailoring shop, designer blouse stitching, bridal blouse stitching, custom blouse stitching, lehenga stitching, long frock stitching, kurti stitching, alteration services, silk saree blouse, machine work, hand work, embroidery, aari work, maggam work, women's boutique, tailoring shop in Chandra Layout, tailoring shop in Canara Bank Colony, best ladies tailor near me",
+      },
+      { name: "author", content: "Kavya Dresses" },
+      { name: "theme-color", content: "#7A4B2A" },
+      { name: "robots", content: "index, follow" },
+      {
+        property: "og:title",
+        content:
+          "Kavya Dresses | Ladies Tailor & Designer Blouse Stitching in Bengaluru",
+      },
+      {
+        property: "og:description",
+        content:
+          "Premium ladies tailoring boutique in Bengaluru — designer blouses, bridal wear, lehenga, long frock, kurti, aari & maggam work, alterations and custom stitching.",
+      },
       { property: "og:type", content: "website" },
+      { property: "og:locale", content: "en_IN" },
+      { property: "og:site_name", content: "Kavya Dresses" },
+      { property: "og:url", content: "/" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
+      {
+        name: "twitter:title",
+        content: "Kavya Dresses | Ladies Tailor in Bengaluru",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "Designer blouse, bridal blouse, lehenga, long frock & kurti stitching in Chandra Layout, Bengaluru.",
+      },
+      { name: "geo.region", content: "IN-KA" },
+      { name: "geo.placename", content: "Bengaluru" },
     ],
     links: [
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      {
+        rel: "preconnect",
+        href: "https://fonts.gstatic.com",
+        crossOrigin: "anonymous",
+      },
       {
         rel: "stylesheet",
-        href: appCss,
+        href: "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap",
       },
+      { rel: "stylesheet", href: appCss },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "canonical", href: "/" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "ClothingStore",
+          name: "Kavya Dresses",
+          description:
+            "Premium ladies tailoring boutique specialising in designer blouse stitching, bridal wear, lehenga, long frock, kurti stitching, aari and maggam work, embroidery and alterations in Bengaluru.",
+          telephone: "+918951722312",
+          currenciesAccepted: "INR",
+          priceRange: "₹₹",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress:
+              "No.16, 8th Cross, Prasanthi Nilaya, Opposite Skyline Apartment, Chandra Layout, 2nd Stage Road, Canara Bank Colony",
+            addressLocality: "Bengaluru",
+            addressRegion: "Karnataka",
+            postalCode: "560072",
+            addressCountry: "IN",
+          },
+          areaServed: "Bengaluru",
+          openingHoursSpecification: [
+            {
+              "@type": "OpeningHoursSpecification",
+              dayOfWeek: [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+              ],
+              opens: "10:00",
+              closes: "20:30",
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              dayOfWeek: "Sunday",
+              opens: "10:00",
+              closes: "14:00",
+            },
+          ],
+        }),
+      },
     ],
   }),
   shellComponent: RootShell,
