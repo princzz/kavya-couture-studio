@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Globe, Check } from "lucide-react";
 import { useI18n, type Lang } from "@/lib/i18n";
-import logoMark from "@/assets/logo-mark.png";
+import kavyaLogo from "@/assets/kavya-logo.png";
 
 export default function LanguageSelect() {
   const { t, choose } = useI18n();
