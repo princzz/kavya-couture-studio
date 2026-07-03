@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import logoMark from "@/assets/logo-mark.png";
+import kavyaLogo from "@/assets/kavya-logo.png";
 import { CONTACT } from "@/lib/site-data";
 
 export default function LoadingScreen({ onDone }: { onDone: () => void }) {
