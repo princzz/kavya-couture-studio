@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Phone } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { CONTACT } from "@/lib/site-data";
-import logoMark from "@/assets/logo-mark.png";
+import kavyaLogo from "@/assets/kavya-logo.png";
 
 const links = [
   { key: "nav.home", href: "#home" },
