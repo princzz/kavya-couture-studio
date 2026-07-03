@@ -2,7 +2,7 @@ import { Phone, MapPin, Instagram, Facebook } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { SERVICES, CONTACT, waLink } from "@/lib/site-data";
 import { WhatsAppIcon } from "./icons";
-import logoMark from "@/assets/logo-mark.png";
+import kavyaLogo from "@/assets/kavya-logo.png";
 
 const quick = [
   { key: "nav.home", href: "#home" },
@@ -20,18 +20,13 @@ export default function Footer() {
     <footer className="gradient-brown pt-16 text-cream/80">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 pb-12 sm:grid-cols-2 lg:grid-cols-4">
         <div>
-          <div className="flex items-center gap-2">
+          <div className="inline-flex items-center rounded-2xl bg-cream px-4 py-3 shadow-soft">
             <img
-              src={logoMark}
+              src={kavyaLogo}
               alt="Kavya Dresses logo"
-              width={512}
-              height={512}
               loading="lazy"
-              className="h-12 w-12 object-contain brightness-125"
+              className="h-11 w-auto object-contain sm:h-12"
             />
-            <span className="font-display text-xl font-bold text-cream">
-              Kavya Dresses
-            </span>
           </div>
           <p className="mt-4 text-sm leading-relaxed text-cream/70">
             {t("footer.about")}

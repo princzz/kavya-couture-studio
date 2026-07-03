@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Globe, Check } from "lucide-react";
 import { useI18n, type Lang } from "@/lib/i18n";
-import logoMark from "@/assets/logo-mark.png";
+import kavyaLogo from "@/assets/kavya-logo.png";
 
 export default function LanguageSelect() {
   const { t, choose } = useI18n();
@@ -21,11 +21,9 @@ export default function LanguageSelect() {
     >
       <div className="w-full max-w-lg text-center">
         <motion.img
-          src={logoMark}
+          src={kavyaLogo}
           alt="Kavya Dresses logo"
-          width={512}
-          height={512}
-          className="mx-auto mb-6 h-24 w-24 object-contain"
+          className="mx-auto mb-6 h-16 w-auto object-contain sm:h-20"
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1, duration: 0.6 }}

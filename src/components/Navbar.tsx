@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Phone } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { CONTACT } from "@/lib/site-data";
-import logoMark from "@/assets/logo-mark.png";
+import kavyaLogo from "@/assets/kavya-logo.png";
 
 const links = [
   { key: "nav.home", href: "#home" },
@@ -36,22 +36,12 @@ export default function Navbar() {
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
-        <a href="#home" className="flex items-center gap-2">
+        <a href="#home" className="flex items-center">
           <img
-            src={logoMark}
-            alt="Kavya Dresses — ladies tailor in Bengaluru logo"
-            width={512}
-            height={512}
-            className="h-11 w-11 object-contain"
+            src={kavyaLogo}
+            alt="Kavya Dresses — ladies tailoring boutique in Bengaluru"
+            className="h-9 w-auto object-contain sm:h-11"
           />
-          <span className="flex flex-col leading-tight">
-            <span className="font-display text-lg font-bold text-brown-dark">
-              Kavya Dresses
-            </span>
-            <span className="text-[10px] uppercase tracking-[0.25em] text-gold">
-              Ladies Boutique
-            </span>
-          </span>
         </a>
 
         <div className="hidden items-center gap-8 lg:flex">
