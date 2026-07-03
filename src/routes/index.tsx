@@ -40,7 +40,7 @@ function App() {
         <Suspense fallback={null}>
           <PromoBanner />
           <WhyChooseUs />
-          <DesignSearch />
+          
           <Gallery />
           <Testimonials />
           <BookAppointment />
