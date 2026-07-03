@@ -2,7 +2,7 @@ import { Phone, MapPin, Instagram, Facebook } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { SERVICES, CONTACT, waLink } from "@/lib/site-data";
 import { WhatsAppIcon } from "./icons";
-import logoMark from "@/assets/logo-mark.png";
+import kavyaLogo from "@/assets/kavya-logo.png";
 
 const quick = [
   { key: "nav.home", href: "#home" },
