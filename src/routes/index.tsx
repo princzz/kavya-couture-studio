@@ -12,7 +12,6 @@ import FloatingButtons from "@/components/FloatingButtons";
 
 const PromoBanner = lazy(() => import("@/components/PromoBanner"));
 const WhyChooseUs = lazy(() => import("@/components/WhyChooseUs"));
-const DesignSearch = lazy(() => import("@/components/DesignSearch"));
 const Gallery = lazy(() => import("@/components/Gallery"));
 const Testimonials = lazy(() => import("@/components/Testimonials"));
 const BookAppointment = lazy(() => import("@/components/BookAppointment"));
