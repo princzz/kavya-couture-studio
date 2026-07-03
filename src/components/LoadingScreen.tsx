@@ -30,20 +30,18 @@ export default function LoadingScreen({ onDone }: { onDone: () => void }) {
       exit={{ opacity: 0 }}
     >
       <div className="relative flex flex-col items-center px-6 text-center">
-        <motion.img
-          src={logoMark}
-          alt="Kavya Dresses logo"
-          width={512}
-          height={512}
-          className="mb-6 h-28 w-28 object-contain sm:h-36 sm:w-36"
+        <motion.div
+          className="mb-6 rounded-2xl bg-cream px-6 py-4 shadow-soft"
           initial={{ opacity: 0, scale: 0.85 }}
-          animate={{
-            opacity: 1,
-            scale: step >= 2 ? 1.08 : 1,
-            filter: step >= 2 ? "brightness(1.35) saturate(1.1)" : "none",
-          }}
+          animate={{ opacity: 1, scale: step >= 2 ? 1.06 : 1 }}
           transition={{ duration: 0.9, ease: "easeInOut" }}
-        />
+        >
+          <img
+            src={kavyaLogo}
+            alt="Kavya Dresses logo"
+            className="h-20 w-auto object-contain sm:h-28"
+          />
+        </motion.div>
 
         <div className="relative h-16 w-[300px] sm:w-[420px]">
           <AnimatePresence mode="wait">
