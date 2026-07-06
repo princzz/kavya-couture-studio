@@ -53,6 +53,8 @@ const en: Dict = {
   "services.eyebrow": "Our Craft",
   "services.title": "Ladies Tailoring Services",
   "services.sub": "Every stitch, hand-picked for perfection — from designer blouses to bridal wear.",
+  "services.viewAll": "View all services",
+  "services.showLess": "Show less",
   // promo
   "promo.eyebrow": "Handcrafted in Chandra Layout",
   "promo.title": "Designer Blouse & Chudidhar Hand Work",
@@ -158,6 +160,8 @@ const kn: Dict = {
   "services.eyebrow": "ನಮ್ಮ ಕಲೆ",
   "services.title": "ಲೇಡೀಸ್ ಟೈಲರಿಂಗ್ ಸೇವೆಗಳು",
   "services.sub": "ಡಿಸೈನರ್ ಬ್ಲೌಸ್‌ನಿಂದ ವಧು ಉಡುಪಿನವರೆಗೆ — ಪ್ರತಿ ಹೊಲಿಗೆಯೂ ಪರಿಪೂರ್ಣ.",
+  "services.viewAll": "ಎಲ್ಲಾ ಸೇವೆಗಳನ್ನು ನೋಡಿ",
+  "services.showLess": "ಕಡಿಮೆ ತೋರಿಸಿ",
   "promo.eyebrow": "ಚಂದ್ರ ಲೇಔಟ್‌ನಲ್ಲಿ ಕೈಯಿಂದ ತಯಾರಿಸಲಾಗಿದೆ",
   "promo.title": "ಡಿಸೈನರ್ ಬ್ಲೌಸ್ ಮತ್ತು ಚೂಡಿದಾರ್ ಹ್ಯಾಂಡ್ ವರ್ಕ್",
   "promo.sub": "ಸೂಕ್ಷ್ಮ ಹ್ಯಾಂಡ್ ವರ್ಕ್, ಮಶೀನ್ ಎಂಬ್ರಾಯ್ಡರಿ, ಆರಿ ಮತ್ತು ಮಗ್ಗಂ ಡಿಸೈನ್‌ಗಳಲ್ಲಿ ಪರಿಣಿತರು.",
