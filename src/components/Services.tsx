@@ -1,4 +1,6 @@
-import { motion } from "framer-motion";
+import { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { ChevronDown } from "lucide-react";
 import {
   Shirt, Sparkles, Hand, Settings, Crown, Flower2, PersonStanding,
   Scissors, Layers, Ruler, Baby, Wand2, Gem, Star, Sparkle, Flower,
