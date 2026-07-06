@@ -3,34 +3,6 @@ import { CONTACT, waLink } from "@/lib/site-data";
 import { WhatsAppIcon } from "./icons";
 import Reveal from "./Reveal";
 
-function MarqueeRow({
-  text,
-  direction,
-  className,
-}: {
-  text: string;
-  direction: "left" | "right";
-  className?: string;
-}) {
-  const items = Array.from({ length: 6 });
-  return (
-    <div className="marquee-pause flex overflow-hidden">
-      <div
-        className={`flex w-max shrink-0 items-center ${
-          direction === "left" ? "animate-marquee-left" : "animate-marquee-right"
-        }`}
-      >
-        {items.map((_, i) => (
-          <span key={i} className={`flex items-center whitespace-nowrap ${className}`}>
-            {text}
-            <span className="mx-6 text-gold sm:mx-10">✦</span>
-          </span>
-        ))}
-      </div>
-    </div>
-  );
-}
-
 export default function DesignPrompt() {
   const { t } = useI18n();
   return (
@@ -38,17 +10,17 @@ export default function DesignPrompt() {
       <div className="pointer-events-none absolute -right-24 top-0 h-48 w-48 rounded-full bg-gold/10 blur-3xl" />
       <div className="pointer-events-none absolute -left-24 bottom-0 h-48 w-48 rounded-full bg-brown/10 blur-3xl" />
 
-      <div className="flex flex-col gap-2 sm:gap-3">
-        <MarqueeRow
-          text={t("prompt.line1")}
-          direction="right"
-          className="font-display text-2xl font-bold text-brown-dark sm:text-4xl"
-        />
-        <MarqueeRow
-          text={t("prompt.line2")}
-          direction="left"
-          className="font-display text-2xl font-bold text-gradient-gold sm:text-4xl"
-        />
+      <div className="mx-auto flex max-w-3xl flex-col items-center gap-1 px-5 text-center sm:gap-2">
+        <Reveal>
+          <h2 className="font-display text-2xl font-bold text-brown-dark sm:text-4xl">
+            {t("prompt.line1")}
+          </h2>
+        </Reveal>
+        <Reveal delay={0.05}>
+          <p className="font-display text-2xl font-bold text-gradient-gold sm:text-4xl">
+            {t("prompt.line2")}
+          </p>
+        </Reveal>
       </div>
 
       <Reveal delay={0.1}>
