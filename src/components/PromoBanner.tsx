@@ -1,11 +1,9 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { useI18n } from "@/lib/i18n";
 import banner from "@/assets/kavya-banner.png";
 import Reveal from "./Reveal";
 
 export default function PromoBanner() {
-  const { t } = useI18n();
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: ref,
