@@ -21,7 +21,7 @@ export const CONTACT = {
     "Bengaluru, Karnataka 560072",
   ],
   mapsQuery: encodeURIComponent(
-    "No.16, 8th Cross, Prasanthi Nilaya, Opposite Skyline Apartment, Chandra Layout, 2nd Stage Road, Canara Bank Colony, Bengaluru, Karnataka 560072",
+    "Kavya Dresses, No.16, 8th Cross, Prasanthi Nilaya, Opposite Skyline Apartment, Chandra Layout, 2nd Stage Road, Canara Bank Colony, Bengaluru, Karnataka 560072",
   ),
 };
 
