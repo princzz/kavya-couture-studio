@@ -53,6 +53,8 @@ const en: Dict = {
   "services.eyebrow": "Our Craft",
   "services.title": "Ladies Tailoring Services",
   "services.sub": "Every stitch, hand-picked for perfection — from designer blouses to bridal wear.",
+  "services.viewAll": "View all services",
+  "services.showLess": "Show less",
   // promo
   "promo.eyebrow": "Handcrafted in Chandra Layout",
   "promo.title": "Designer Blouse & Chudidhar Hand Work",
