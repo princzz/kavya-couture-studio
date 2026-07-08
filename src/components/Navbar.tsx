@@ -1,9 +1,8 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Phone } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { CONTACT } from "@/lib/site-data";
-import kavyaLogo from "@/assets/kavya-logo.png";
 
 const links = [
   { key: "nav.home", href: "#home" },
@@ -14,34 +13,23 @@ const links = [
 
 export default function Navbar() {
   const { t, lang, setLang } = useI18n();
-  const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   return (
     <motion.header
       initial={{ y: -80, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-cream/90 shadow-soft backdrop-blur-md"
-          : "bg-transparent"
-      }`}
+      className="fixed inset-x-0 top-0 z-50 bg-cream/95 shadow-soft backdrop-blur-md transition-all duration-300"
     >
-      <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
-        <a href="#home" className="flex items-center">
-          <img
-            src={kavyaLogo}
-            alt="Kavya Dresses — ladies tailoring boutique in Bengaluru"
-            className="h-9 w-auto object-contain sm:h-11"
-          />
+      <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 sm:px-6">
+        <a href="#home" className="flex flex-col items-start leading-none">
+          <span className="kn text-sm font-bold tracking-wide text-logo-kn sm:text-base">
+            {CONTACT.nameKn}
+          </span>
+          <span className="font-logo text-2xl font-normal text-brown sm:text-3xl">
+            {CONTACT.name}
+          </span>
         </a>
 
         <div className="hidden items-center gap-8 lg:flex">

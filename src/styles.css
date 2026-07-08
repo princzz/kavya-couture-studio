@@ -50,8 +50,11 @@
   --color-brown-dark: var(--brown-dark);
 
   --font-display: "Playfair Display", Georgia, serif;
+  --font-logo: "Great Vibes", "Playfair Display", cursive;
   --font-body: "Poppins", system-ui, sans-serif;
   --font-kannada: "Noto Sans Kannada", "Poppins", sans-serif;
+
+  --color-logo-kn: var(--logo-kn);
 
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
@@ -100,6 +103,7 @@
   --gold-soft: #e2c56f;
   --brown: #7a4b2a;
   --brown-dark: #4e2e1e;
+  --logo-kn: #1e3a5f;
 
   /* Gradients & shadows */
   --gradient-gold: linear-gradient(135deg, #e2c56f 0%, #c89b35 55%, #a97f22 100%);
