@@ -244,7 +244,6 @@ export function I18nProvider({ children }: { children: ReactNode }) {
       localStorage.getItem(STORAGE_KEY)) as Lang | null;
     if (saved === "en" || saved === "kn") {
       setLangState(saved);
-      setChosen(true);
     }
   }, []);
 
