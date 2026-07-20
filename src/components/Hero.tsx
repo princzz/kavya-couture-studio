@@ -1,45 +1,28 @@
-import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Phone, ChevronDown, CalendarHeart } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
-import { HERO_SLIDES, CONTACT, waLink } from "@/lib/site-data";
+import { CONTACT, waLink } from "@/lib/site-data";
 import { WhatsAppIcon } from "./icons";
+import heroVideo from "@/assets/hero.mp4.asset.json";
 
 export default function Hero() {
   const { t } = useI18n();
-  const [idx, setIdx] = useState(0);
-
-  useEffect(() => {
-    const id = setInterval(
-      () => setIdx((i) => (i + 1) % HERO_SLIDES.length),
-      2000,
-    );
-    return () => clearInterval(id);
-  }, []);
-
-  const slide = HERO_SLIDES[idx];
 
   return (
     <section
       id="home"
       className="relative flex min-h-[100svh] items-center justify-center overflow-hidden gradient-brown pt-16"
     >
-      {/* Rotating background image */}
-      <AnimatePresence mode="popLayout">
-        <motion.img
-          key={idx}
-          src={slide.src}
-          alt={slide.alt}
-          fetchPriority={idx === 0 ? "high" : "auto"}
-          width={1131}
-          height={1414}
-          className="absolute inset-0 h-full w-full object-cover"
-          initial={{ opacity: 0, scale: 1.12 }}
-          animate={{ opacity: 0.55, scale: 1 }}
-          exit={{ opacity: 0, scale: 1.04 }}
-          transition={{ duration: 1.1, ease: "easeInOut" }}
-        />
-      </AnimatePresence>
+      {/* Background video */}
+      <video
+        src={heroVideo.url}
+        autoPlay
+        loop
+        muted
+        playsInline
+        preload="metadata"
+        className="absolute inset-0 h-full w-full object-cover opacity-60"
+      />
 
       {/* Overlay gradient */}
       <div
@@ -49,6 +32,7 @@ export default function Hero() {
             "linear-gradient(180deg, rgba(30,18,10,0.55) 0%, rgba(30,18,10,0.35) 40%, rgba(30,18,10,0.9) 100%)",
         }}
       />
+
 
       <div className="relative z-10 mx-auto max-w-4xl px-5 text-center">
         <motion.span
