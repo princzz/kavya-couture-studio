@@ -99,18 +99,8 @@ export default function Hero() {
           </a>
         </motion.div>
 
-        {/* dots */}
-        <div className="mt-8 flex items-center justify-center gap-2">
-          {HERO_SLIDES.map((_, i) => (
-            <button
-              key={i}
-              onClick={() => setIdx(i)}
-              aria-label={`Slide ${i + 1}`}
-              className={`h-1.5 rounded-full transition-all ${i === idx ? "w-6 bg-gold" : "w-1.5 bg-cream/40"}`}
-            />
-          ))}
-        </div>
-      </div>
+
+
 
       {/* Scroll indicator */}
       <motion.a
