@@ -98,11 +98,10 @@ export default function Hero() {
             {t("hero.call")}
           </a>
         </motion.div>
-
-
-
+      </div>
 
       {/* Scroll indicator */}
+
       <motion.a
         href="#craft"
         className="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-1 text-cream/70"
