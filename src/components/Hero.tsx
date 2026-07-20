@@ -65,23 +65,6 @@ export default function Hero() {
           {t("hero.sub")}
         </motion.p>
 
-        {/* Category label */}
-        <div className="mt-5 h-7">
-          <AnimatePresence mode="wait">
-            <motion.span
-              key={slide.catKey + idx}
-              initial={{ opacity: 0, y: 8 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.4 }}
-              className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.3em] text-gold"
-            >
-              <span className="h-px w-6 bg-gold/60" />
-              {t(slide.catKey)}
-              <span className="h-px w-6 bg-gold/60" />
-            </motion.span>
-          </AnimatePresence>
-        </div>
 
         <motion.div
           initial={{ opacity: 0, y: 18 }}
