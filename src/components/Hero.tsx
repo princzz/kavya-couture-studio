@@ -1,45 +1,28 @@
-import { useEffect, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { Phone, ChevronDown, CalendarHeart } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
-import { HERO_SLIDES, CONTACT, waLink } from "@/lib/site-data";
+import { CONTACT, waLink } from "@/lib/site-data";
 import { WhatsAppIcon } from "./icons";
+import heroVideo from "@/assets/hero.mp4.asset.json";
 
 export default function Hero() {
   const { t } = useI18n();
-  const [idx, setIdx] = useState(0);
-
-  useEffect(() => {
-    const id = setInterval(
-      () => setIdx((i) => (i + 1) % HERO_SLIDES.length),
-      2000,
-    );
-    return () => clearInterval(id);
-  }, []);
-
-  const slide = HERO_SLIDES[idx];
 
   return (
     <section
       id="home"
       className="relative flex min-h-[100svh] items-center justify-center overflow-hidden gradient-brown pt-16"
     >
-      {/* Rotating background image */}
-      <AnimatePresence mode="popLayout">
-        <motion.img
-          key={idx}
-          src={slide.src}
-          alt={slide.alt}
-          fetchPriority={idx === 0 ? "high" : "auto"}
-          width={1131}
-          height={1414}
-          className="absolute inset-0 h-full w-full object-cover"
-          initial={{ opacity: 0, scale: 1.12 }}
-          animate={{ opacity: 0.55, scale: 1 }}
-          exit={{ opacity: 0, scale: 1.04 }}
-          transition={{ duration: 1.1, ease: "easeInOut" }}
-        />
-      </AnimatePresence>
+      {/* Background video */}
+      <video
+        src={heroVideo.url}
+        autoPlay
+        loop
+        muted
+        playsInline
+        preload="metadata"
+        className="absolute inset-0 h-full w-full object-cover opacity-60"
+      />
 
       {/* Overlay gradient */}
       <div
@@ -49,6 +32,7 @@ export default function Hero() {
             "linear-gradient(180deg, rgba(30,18,10,0.55) 0%, rgba(30,18,10,0.35) 40%, rgba(30,18,10,0.9) 100%)",
         }}
       />
+
 
       <div className="relative z-10 mx-auto max-w-4xl px-5 text-center">
         <motion.span
@@ -81,23 +65,6 @@ export default function Hero() {
           {t("hero.sub")}
         </motion.p>
 
-        {/* Category label */}
-        <div className="mt-5 h-7">
-          <AnimatePresence mode="wait">
-            <motion.span
-              key={slide.catKey + idx}
-              initial={{ opacity: 0, y: 8 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.4 }}
-              className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.3em] text-gold"
-            >
-              <span className="h-px w-6 bg-gold/60" />
-              {t(slide.catKey)}
-              <span className="h-px w-6 bg-gold/60" />
-            </motion.span>
-          </AnimatePresence>
-        </div>
 
         <motion.div
           initial={{ opacity: 0, y: 18 }}
@@ -131,21 +98,10 @@ export default function Hero() {
             {t("hero.call")}
           </a>
         </motion.div>
-
-        {/* dots */}
-        <div className="mt-8 flex items-center justify-center gap-2">
-          {HERO_SLIDES.map((_, i) => (
-            <button
-              key={i}
-              onClick={() => setIdx(i)}
-              aria-label={`Slide ${i + 1}`}
-              className={`h-1.5 rounded-full transition-all ${i === idx ? "w-6 bg-gold" : "w-1.5 bg-cream/40"}`}
-            />
-          ))}
-        </div>
       </div>
 
       {/* Scroll indicator */}
+
       <motion.a
         href="#craft"
         className="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-1 text-cream/70"
