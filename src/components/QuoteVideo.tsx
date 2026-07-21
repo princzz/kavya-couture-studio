@@ -35,6 +35,9 @@ export default function QuoteVideo() {
               }`}
             >
               {quote}
+            </blockquote>
+          </Reveal>
+
 
         </div>
       </div>
