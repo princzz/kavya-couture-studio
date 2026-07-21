@@ -3,6 +3,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Phone } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { CONTACT } from "@/lib/site-data";
+import kavyaLogo from "@/assets/kavya-logo.png";
+
 
 const links = [
   { key: "nav.home", href: "#home" },
@@ -23,14 +25,14 @@ export default function Navbar() {
       className="fixed inset-x-0 top-0 z-50 bg-cream/95 shadow-soft backdrop-blur-md transition-all duration-300"
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 sm:px-6">
-        <a href="#home" className="flex flex-col items-start leading-none">
-          <span className="kn text-sm font-bold tracking-wide text-logo-kn sm:text-base">
-            {CONTACT.nameKn}
-          </span>
-          <span className="font-logo text-2xl font-normal text-brown sm:text-3xl">
-            {CONTACT.name}
-          </span>
+        <a href="#home" className="flex items-center" aria-label={CONTACT.name}>
+          <img
+            src={kavyaLogo}
+            alt="Kavya Dresses logo"
+            className="h-10 w-auto object-contain sm:h-12"
+          />
         </a>
+
 
         <div className="hidden items-center gap-8 lg:flex">
           {links.map((l) => (
