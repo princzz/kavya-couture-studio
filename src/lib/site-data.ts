@@ -13,15 +13,15 @@ export const CONTACT = {
   phoneDisplay: "+91 89517 22312",
   whatsapp: "918951722312",
   address:
-    "No.16, 8th Cross, Prasanthi Nilaya, Opposite Skyline Apartment, Chandra Layout, 2nd Stage Road, Canara Bank Colony, Bengaluru, Karnataka 560072",
+    "22/1, 1st Main Road, Canara Bank Colony Road, Chandra Layout, Bengaluru, Karnataka 560072",
   addressLines: [
-    "No.16, 8th Cross, Prasanthi Nilaya,",
-    "Opposite Skyline Apartment, Chandra Layout,",
-    "2nd Stage Road, Canara Bank Colony,",
+    "22/1, 1st Main Road,",
+    "Canara Bank Colony Road,",
+    "Chandra Layout,",
     "Bengaluru, Karnataka 560072",
   ],
   mapsQuery: encodeURIComponent(
-    "Kavya Dresses, No.16, 8th Cross, Prasanthi Nilaya, Opposite Skyline Apartment, Chandra Layout, 2nd Stage Road, Canara Bank Colony, Bengaluru, Karnataka 560072",
+    "Kavya Dresses, 22/1, 1st Main Road, Canara Bank Colony Road, Chandra Layout, Bengaluru, Karnataka 560072",
   ),
 };
 
