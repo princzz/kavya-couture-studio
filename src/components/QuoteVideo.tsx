@@ -12,33 +12,34 @@ export default function QuoteVideo() {
   const quote = lang === "kn" ? QUOTE_KN : QUOTE_EN;
 
   return (
-    <section className="relative bg-background py-16 sm:py-20">
-      <div className="mx-auto max-w-4xl px-5">
-        <Reveal>
-          <blockquote
-            className={`mx-auto max-w-3xl text-center font-display text-xl italic leading-relaxed text-brown-dark sm:text-2xl md:text-3xl ${
-              lang === "kn" ? "kn" : ""
-            }`}
-          >
-            <span className="mr-1 font-display text-4xl leading-none text-gold">“</span>
-            {quote}
-            <span className="ml-1 font-display text-4xl leading-none text-gold">”</span>
-          </blockquote>
-        </Reveal>
+    <section className="relative w-full overflow-hidden bg-brown-dark">
+      <div className="relative h-[85vh] min-h-[520px] w-full">
+        <video
+          src={quoteVideo.url}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="metadata"
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+        {/* Readability overlays */}
+        <div className="absolute inset-0 bg-black/45" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/20 to-black/60" />
 
-        <Reveal delay={0.1}>
-          <div className="relative mx-auto mt-10 overflow-hidden rounded-3xl shadow-gold ring-1 ring-gold/20">
-            <video
-              src={quoteVideo.url}
-              autoPlay
-              loop
-              muted
-              playsInline
-              preload="metadata"
-              className="h-full w-full object-cover"
-            />
-          </div>
-        </Reveal>
+        <div className="relative z-10 flex h-full items-center justify-center px-6">
+          <Reveal>
+            <blockquote
+              className={`mx-auto max-w-3xl text-center font-display italic leading-relaxed text-cream drop-shadow-[0_2px_20px_rgba(0,0,0,0.6)] text-2xl sm:text-3xl md:text-4xl ${
+                lang === "kn" ? "kn" : ""
+              }`}
+            >
+              <span className="mr-1 font-display text-5xl leading-none text-gold">“</span>
+              {quote}
+              <span className="ml-1 font-display text-5xl leading-none text-gold">”</span>
+            </blockquote>
+          </Reveal>
+        </div>
       </div>
     </section>
   );
