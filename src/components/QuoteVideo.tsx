@@ -34,11 +34,8 @@ export default function QuoteVideo() {
                 lang === "kn" ? "kn" : ""
               }`}
             >
-              <span className="mr-1 font-display text-5xl leading-none text-gold">“</span>
               {quote}
-              <span className="ml-1 font-display text-5xl leading-none text-gold">”</span>
-            </blockquote>
-          </Reveal>
+
         </div>
       </div>
     </section>
