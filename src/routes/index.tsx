@@ -11,6 +11,7 @@ import Services from "@/components/Services";
 import FloatingButtons from "@/components/FloatingButtons";
 
 const PromoBanner = lazy(() => import("@/components/PromoBanner"));
+const QuoteVideo = lazy(() => import("@/components/QuoteVideo"));
 const WhyChooseUs = lazy(() => import("@/components/WhyChooseUs"));
 const Gallery = lazy(() => import("@/components/Gallery"));
 const Testimonials = lazy(() => import("@/components/Testimonials"));
@@ -39,6 +40,7 @@ function App() {
         <Services />
         <Suspense fallback={null}>
           <PromoBanner />
+          <QuoteVideo />
           <WhyChooseUs />
           
           <Gallery />
