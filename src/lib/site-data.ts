@@ -5,6 +5,11 @@ import longFrock from "@/assets/gallery/longfrock-pink.png";
 import topCream from "@/assets/gallery/top-cream.jpg";
 import blouseMaggam from "@/assets/gallery/blouse-maggam-green.jpeg";
 import blouseSilk from "@/assets/gallery/blouse-silk-blue.jpeg";
+import shopOpening1 from "@/assets/gallery/shop-opening-1.jpg";
+import shopOpening2 from "@/assets/gallery/shop-opening-2.jpg";
+import longFrockGreen from "@/assets/gallery/longfrock-green.jpg";
+import lehengaPink from "@/assets/gallery/lehenga-pink.jpg";
+import blouseMaggamPeach from "@/assets/gallery/blouse-maggam-peach.jpg";
 
 export const CONTACT = {
   name: "Kavya Dresses",
@@ -82,6 +87,11 @@ export const GALLERY: GalleryItem[] = [
   { src: topPink, cat: "Kurti", titleEn: "Pintuck Designer Top", titleKn: "ಡಿಸೈನರ್ ಟಾಪ್", alt: "Pink designer ladies top kurti — kurti stitching Bengaluru" },
   { src: topCream, cat: "Kurti", titleEn: "Cotton Designer Top", titleKn: "ಕಾಟನ್ ಡಿಸೈನರ್ ಟಾಪ್", alt: "Cream cotton designer top with gota detailing — ladies top tailoring" },
   { src: topPink, cat: "Alterations", titleEn: "Perfect Fit Alteration", titleKn: "ಪರಿಪೂರ್ಣ ಆಲ್ಟರೇಶನ್", alt: "Alteration and refitting services for ladies wear Bengaluru" },
+  { src: shopOpening1, cat: "All", titleEn: "Kavya Couture Studio Pooja", titleKn: "ಕಾವ್ಯ ಕೌಚರ್ ಸ್ಟುಡಿಯೋ ಪೂಜೆ", alt: "Kavya Couture Studio Pooja and Opening" },
+  { src: shopOpening2, cat: "All", titleEn: "Kavya Couture Studio Opening", titleKn: "ಕಾವ್ಯ ಕೌಚರ್ ಸ್ಟುಡಿಯೋ ಉದ್ಘಾಟನೆ", alt: "Kavya Couture Studio Opening Ceremony" },
+  { src: longFrockGreen, cat: "Long Frock", titleEn: "Green Designer Long Frock", titleKn: "ಹಸಿರು ಡಿಸೈನರ್ ಲಾಂಗ್ ಫ್ರಾಕ್", alt: "Green elegant designer long frock gown" },
+  { src: lehengaPink, cat: "Bridal", titleEn: "Pink Pleated Lehenga", titleKn: "ಗುಲಾಬಿ ಬಣ್ಣದ ಲೆಹೆಂಗಾ", alt: "Light pink peach pleated lehenga with blouse" },
+  { src: blouseMaggamPeach, cat: "Bridal", titleEn: "Peach Maggam Work Blouse", titleKn: "ಪೀಚ್ ಮಗ್ಗಂ ವರ್ಕ್ ಬ್ಲೌಸ್", alt: "Peach designer blouse with heavy maggam work" },
 ];
 
 export type DesignItem = {

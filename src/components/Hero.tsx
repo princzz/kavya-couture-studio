@@ -3,7 +3,7 @@ import { Phone, ChevronDown, CalendarHeart } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { CONTACT, waLink } from "@/lib/site-data";
 import { WhatsAppIcon } from "./icons";
-import heroVideo from "@/assets/hero.mp4.asset.json";
+import heroVideo from "@/assets/hero.mp4";
 
 export default function Hero() {
   const { t } = useI18n();
@@ -15,7 +15,7 @@ export default function Hero() {
     >
       {/* Background video */}
       <video
-        src={heroVideo.url}
+        src={heroVideo}
         autoPlay
         loop
         muted

@@ -1,6 +1,6 @@
 import { useI18n } from "@/lib/i18n";
 import Reveal from "./Reveal";
-import quoteVideo from "@/assets/quote.mp4.asset.json";
+import quoteVideo from "@/assets/quote.mp4";
 
 const QUOTE_EN =
   "The right tailor doesn't just make clothes—they bring your vision to life. Choose wisely.";
@@ -15,7 +15,7 @@ export default function QuoteVideo() {
     <section className="relative w-full overflow-hidden bg-brown-dark">
       <div className="relative h-[85vh] min-h-[520px] w-full">
         <video
-          src={quoteVideo.url}
+          src={quoteVideo}
           autoPlay
           loop
           muted
@@ -30,9 +30,8 @@ export default function QuoteVideo() {
         <div className="relative z-10 flex h-full items-center justify-center px-6">
           <Reveal>
             <blockquote
-              className={`mx-auto max-w-3xl text-center font-display italic leading-relaxed text-cream drop-shadow-[0_2px_20px_rgba(0,0,0,0.6)] text-2xl sm:text-3xl md:text-4xl ${
-                lang === "kn" ? "kn" : ""
-              }`}
+              className={`mx-auto max-w-3xl text-center font-display italic leading-relaxed text-cream drop-shadow-[0_2px_20px_rgba(0,0,0,0.6)] text-2xl sm:text-3xl md:text-4xl ${lang === "kn" ? "kn" : ""
+                }`}
             >
               {quote}
             </blockquote>
